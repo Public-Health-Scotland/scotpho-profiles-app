@@ -306,7 +306,7 @@ about_jsna_text <- navset_pill_list(
   ),
   nav_panel("Further information",
             h3("Futher information"),
-            p("INSERT LINKS FOR FURTHER INFO HERE  ",
+            p("Add text about JSNA profile here  ",
               tags$a("Active Scotland Outcomes Framework dashabord ",href="https://scotland.shinyapps.io/sg-active-scotland-outcomes-framework-indicators/", target = "_blank"),
               "which provides further information relating to alcohol."),
             br()
