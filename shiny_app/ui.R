@@ -327,9 +327,16 @@ page_navbar(
                                   card(
                                     class = "m-3",
                                     id = "HBM_banner",
-                                    card_header(bs_icon("info-circle-fill", size = "1.2em"), "Additional indicators", class = "info-box-header"),
+                                    card_header(bs_icon("info-circle-fill", size = "1.2em"), "Profile in development:", class = "info-box-header"),
                                     card_body(
-                                      p("Health board level data for three additional indicators within the 'adult' domain of this indicator set can be accessed using the details below."),
+                                      p("Background information about this profile can be viewed in the ",
+                                        actionLink(inputId = "cli_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
+                                        " section or guidance and with a full list of the indicators identified can be ",
+                                        tags$a(
+                                            "downloaded in Excel format",
+                                            href = "https://www.scotpho.org.uk/media/2720/phf-board-indicators-01-december-2026.xlsx")),
+                                      
+                                      p("A small number of indicators included in from the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
                                       tags$ul(
                                         tags$li(
                                           "NHS Smoking services: Successful quit attempts (Percentage of annual LDP standard achieved) (", 
@@ -416,7 +423,7 @@ page_navbar(
                                  conditionalPanel("input.profile_choices == 'Children & Young People'", about_cyp_text),
                                  conditionalPanel("input.profile_choices == 'Climate'", about_cli_text),
                                  conditionalPanel("input.profile_choices == 'Physical Activity'", about_pa_text),
-                                 conditionalPanel("input.profile_choices == 'Health Board Monitoring", about_hbm_text)
+                                 conditionalPanel("input.profile_choices == 'Health Board Monitoring'", about_hbm_text)
                        )
 
                        
