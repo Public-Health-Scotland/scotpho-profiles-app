@@ -77,9 +77,13 @@ pd_bound <- readRDS("data/PD_boundary.rds") # Police divisions
 all_subtabs <- c("summary_tab",
                  "trends_tab",
                  "rank_tab", 
-                 "simd_tab", 
+                 "simd_tab",
                  "pop_groups_tab", 
                  "about_profile_tab")
+
+# might revist what tabs load/how they are set when development more complete - not sure whats most efficient/quickest loading
+jsna_subtabs <- c("demographics_tab",
+                  "about_profile_tab")
 
 
 # this list contains information on each profile within the tool:
@@ -134,7 +138,7 @@ profiles_list <- list(
     short_name = "SNA",
     homepage_description = markdown("View indicators relating to **Overall health outcome measures**, **Demographics**, **Building blocks of health**, **Health & wellbeing** and **Risk factors**"),
     domain_order = c("Overall health outcome measures","Demographics","Building blocks of health","Health and wellbeing","Maternal, Children & young people","Risk factors","Adult social care"),
-    subtabs = all_subtabs,
+    subtabs = jsna_subtabs,
     nav_id = "Profiles",
     new = TRUE,
     active = TRUE

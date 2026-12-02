@@ -225,6 +225,7 @@ function(input, output, session) {
    simd_navpanel_server("simd", simd_data, geo_selections, selected_profile, session)
    pop_groups_server("pop_groups",popgroup_data, geo_selections, selected_profile, session)
 
+   demographics_mod_server("demographics",demographic_data, geo_selections, selected_profile, session)
   
    # running module for the long-term monitoring of HE tab
    ltmhi_Server(id = "ltmhi")
@@ -319,6 +320,23 @@ function(input, output, session) {
     )
     }
   })
+  
+  
+  # 5. DEMOGRAPHIC DATA (data behind population pyramid) - This tab only part of JSNA profile need to think about when this needs to run
+  # ideally might also want to include ethnicity and housing tenure dataset filtering in this same function? or wrapping in bigger function?
+
+  demographic_data <- reactive({
+    req(input$profile_choices != "")
+    demographic_dataset |>
+      filter(
+        (areatype == geo_selections()$areatype & areaname == geo_selections()$areaname) |
+          areatype == "Scotland"
+      )
+  })
+  
+  
+  
+  
   
   
   
