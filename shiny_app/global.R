@@ -45,6 +45,11 @@ main_dataset <- setDT(read_parquet("data/main_dataset.parquet")) # main dataset 
 simd_dataset <- setDT(read_parquet("data/deprivation_dataset.parquet")) # dataset behind simd panel
 popgroup_dataset <- setDT(read_parquet("data/popgroup_dataset.parquet")) # dataset behind popgroup panel
 
+#JSNA datasets
+demographic_dataset <- setDT(read_parquet("data/demographic_dataset")) # dataset behind demographics population pyramid
+jsna_ethnicity_dataset <- setDT(read_parquet("data/jsna_ethnicity_dataset")) # dataset behind JSNA populations by ethnicity 
+jsna_housing_tenure_dataset <- setDT(read_parquet("data/demographic_dataset")) # dataset behind JSNA housing tenure
+
 # lookups
 geo_lookup <- setDT(readRDS("data/profiles_geo_lookup.rds")) # geography lookup
 main_data_geo_nodes <- readRDS("data/main_dataset_geography_nodes.rds") # geography nodes for data table tab
