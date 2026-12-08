@@ -422,7 +422,7 @@ page_navbar(
                                  conditionalPanel("input.profile_choices == 'Children & Young People'", about_cyp_text),
                                  conditionalPanel("input.profile_choices == 'Climate'", about_cli_text),
                                  conditionalPanel("input.profile_choices == 'Physical Activity'", about_pa_text),
-                                 conditionalPanel("input.profile_choices == 'Health Board Monitoring'", about_hbm_text)
+                                 conditionalPanel("input.profile_choices == 'NHS Board population health indicators'", about_hbm_text)
                        )
 
                        
