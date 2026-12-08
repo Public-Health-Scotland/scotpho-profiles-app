@@ -160,8 +160,8 @@ profiles_list <- list(
     active = TRUE
   ),
   
-  # Health board monitoring profile
-  "Health Board Monitoring" = list(
+  # Health board monitoring profile (now called NHS board population health indicators)
+  "NHS Board population health indicators" = list(
     short_name = "HBM",
     homepage_description = markdown("View indicators intended to help NHS Boards monitor progress against the priorities of the **Population Health Framework**."),
     domain_order = c("Overall", "Childhood", "Adulthood (pregnancy)", "Adulthood"),

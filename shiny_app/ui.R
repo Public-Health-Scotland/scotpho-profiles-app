@@ -352,19 +352,18 @@ page_navbar(
                                           tags$a(
                                             "Link to publication",
                                             href = "https://publichealthscotland.scot/publications/outcomes-of-referrals-to-weight-management-and-type-2-diabetes-prevention-and-remission-services/",
-                                            target = "_blank"
-                                          ),
+                                            target = "_blank"),
                                           ")"
                                         ),
                                         tags$li(
-                                          "Number of people initiated on, and completed, treatment for HCV (unpublished and accessible within the PHS Bloodborne 
-                                           Virus and Sexually Transmitted Infections (BBVSTI) management information dashboard)",
+                                          "Number of people initiated on treatment for HCV (",
                                           tags$a(
-                                            href = "mailto:phs.bbvsti@phs.scot",
-                                            "Contact PHS BBV/STI team"
-                                          )
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/surveillance-of-hepatitis-c-in-scotland/surveillance-of-hepatitis-c-in-scotland-progress-on-elimination-of-hepatitis-c-as-a-major-public-health-concern-2026-update/",
+                                            target = "_blank"),
+                                          ")"
+                                        ),
                                         )
-                                      )
                                     )
                                  ),
                                  
