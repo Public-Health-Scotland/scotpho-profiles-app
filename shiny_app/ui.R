@@ -323,6 +323,50 @@ page_navbar(
                                      )
                                  ),
                                  
+                                 # only display this card when Health Board Monitoring profile has been selected
+                                  card(
+                                    class = "m-3",
+                                    id = "HBM_banner",
+                                    card_header(bs_icon("info-circle-fill", size = "1.2em"), "Profile in development:", class = "info-box-header"),
+                                    card_body(
+                                      p("Background information about this profile can be viewed in the ",
+                                        actionLink(inputId = "hbm_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
+                                        " section or guidance with a full list of the indicators identified can be ",
+                                        tags$a(
+                                            "downloaded in Excel format",
+                                            href = "https://www.scotpho.org.uk/media/2720/phf-board-indicators-01-december-2026.xlsx")),
+                                      
+                                      p("A small number of indicators included in the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
+                                      tags$ul(
+                                        tags$li(
+                                          "NHS Smoking services: Successful quit attempts (Percentage of annual LDP standard achieved) (", 
+                                          tags$a(
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/nhs-stop-smoking-services-scotland/",
+                                            target = "_blank"
+                                          ),
+                                          ")"
+                                        ),
+                                        tags$li(
+                                          "Number of referrals into adult weight management and type 2 diabetes prevention and remission (combined) (",
+                                          tags$a(
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/outcomes-of-referrals-to-weight-management-and-type-2-diabetes-prevention-and-remission-services/",
+                                            target = "_blank"),
+                                          ")"
+                                        ),
+                                        tags$li(
+                                          "Number of people initiated on treatment for HCV (",
+                                          tags$a(
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/surveillance-of-hepatitis-c-in-scotland/surveillance-of-hepatitis-c-in-scotland-progress-on-elimination-of-hepatitis-c-as-a-major-public-health-concern-2026-update/",
+                                            target = "_blank"),
+                                          ")"
+                                        ),
+                                        )
+                                    )
+                                 ),
+                                 
                                  # only display this card when physical activity profile selected
                                  conditionalPanel(condition = "input.profile_choices == 'Physical Activity'",
                                                   br(),
@@ -378,7 +422,7 @@ page_navbar(
                                  conditionalPanel("input.profile_choices == 'Children & Young People'", about_cyp_text),
                                  conditionalPanel("input.profile_choices == 'Climate'", about_cli_text),
                                  conditionalPanel("input.profile_choices == 'Physical Activity'", about_pa_text),
-                                 conditionalPanel("input.profile_choices == 'Health Board Monitoring", about_hbm_text)
+                                 conditionalPanel("input.profile_choices == 'NHS Board population health indicators'", about_hbm_text)
                        )
 
                        

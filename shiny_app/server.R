@@ -63,7 +63,7 @@ function(input, output, session) {
   # navigate to the 'about this profile' tab 
   # when on the climate profile and user clicks link
   # on trends tab
-  observeEvent(input$cli_about_link, {
+  observeEvent(c(input$cli_about_link,input$hbm_about_link), {
     nav_select(
       id = "sub_tabs",
       selected = "about_profile_tab"
@@ -191,6 +191,7 @@ function(input, output, session) {
   observeEvent(input$profile_choices, {
     toggle(id = "CWB_banner", condition = input$profile_choices == "Population Health")
     toggle(id = "MEN_banner", condition = input$profile_choices == "Adult Mental Health")
+    toggle(id = "HBM_banner", condition = input$profile_choices == "NHS Board population health indicators")
   })
   
 
