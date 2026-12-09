@@ -330,7 +330,7 @@ page_navbar(
                                     card_header(bs_icon("info-circle-fill", size = "1.2em"), "Profile in development:", class = "info-box-header"),
                                     card_body(
                                       p("Background information about this profile can be viewed in the ",
-                                        actionLink(inputId = "cli_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
+                                        actionLink(inputId = "hbm_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
                                         " section or guidance with a full list of the indicators identified can be ",
                                         tags$a(
                                             "downloaded in Excel format",
