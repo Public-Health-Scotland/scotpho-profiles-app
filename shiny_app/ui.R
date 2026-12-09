@@ -331,12 +331,12 @@ page_navbar(
                                     card_body(
                                       p("Background information about this profile can be viewed in the ",
                                         actionLink(inputId = "cli_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
-                                        " section or guidance and with a full list of the indicators identified can be ",
+                                        " section or guidance with a full list of the indicators identified can be ",
                                         tags$a(
                                             "downloaded in Excel format",
                                             href = "https://www.scotpho.org.uk/media/2720/phf-board-indicators-01-december-2026.xlsx")),
                                       
-                                      p("A small number of indicators included in from the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
+                                      p("A small number of indicators included in the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
                                       tags$ul(
                                         tags$li(
                                           "NHS Smoking services: Successful quit attempts (Percentage of annual LDP standard achieved) (", 
