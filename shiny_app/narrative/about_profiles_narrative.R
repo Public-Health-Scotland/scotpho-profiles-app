@@ -602,7 +602,7 @@ about_hbm_text <- navset_pill_list(
   nav_panel("How to access the data",
             h3("How to access the data"),
             p("A complete list of the indicators, including details of their purpose and the decisions they can inform, is included in", 
-            tags$a("this Excel Workbook ",href = "https://www.scotpho.org.uk/media/2720/phf-board-indicators-01-december-2026.xlsx"),
+             tags$a("this Excel Workbook ",href = "https://www.scotpho.org.uk/media/2721/nhs-board-population-health-indicators-december-2026.xlsx"),
             " (on the Indicator list tab).",
             "The majority of the indicators have data available in the public domain, and have been included in this profile.
               For a small number of indicators, the data is available to Boards through other sources, which are detailed in the workbook."),
