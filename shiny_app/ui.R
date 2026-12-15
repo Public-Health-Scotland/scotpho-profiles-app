@@ -334,7 +334,7 @@ page_navbar(
                                         " section or guidance with a full list of the indicators identified can be ",
                                         tags$a(
                                             "downloaded in Excel format",
-                                            href = "https://www.scotpho.org.uk/media/2721/nhs-board-population-health-indicators-december-2026.xlsx")),
+                                            href = "https://www.scotpho.org.uk/media/2721/nhs-board-population-health-indicators-december-2026.xlsx")),  # also linked to in about profile narrative - excel file hosted in scotpho media library
                                       
                                       p("A small number of indicators included in the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
                                       tags$ul(
