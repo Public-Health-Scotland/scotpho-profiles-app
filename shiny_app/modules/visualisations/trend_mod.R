@@ -459,9 +459,12 @@ trend_mod_server <- function(id, filtered_data, geo_selections, selected_profile
       
       # create a y-axis column depending on whether user selects numerator or rate
       df <- df |>
-        mutate(y = case_when(input$variable == "Numerator" ~ numerator,
-                             input$variable == "Rate" ~ measure)) |>
-        
+      #  mutate(y = case_when(input$variable == "Numerator" ~ numerator,
+      #                      input$variable == "Rate" ~ measure)) |>
+      
+        mutate(
+          y = if (input$variable == "Numerator") numerator else measure)|>
+          
         # arrange data by year
         arrange(year)
       
