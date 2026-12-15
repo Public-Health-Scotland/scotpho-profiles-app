@@ -579,25 +579,37 @@ about_shi_text <-
 
 
 #############################################.
-# Health board monitoring profile ------
+# NHS Board Population health indicators ----
+# (formerly Health board monitoring indicators) 
 #############################################.
 
 
 about_hbm_text <- navset_pill_list(
   widths = c(3, 9),
 
-  nav_panel("About this dashboard ",
-            h3("About this dashboard "),
-            p("Following a request from Directors of Public Health for a consistent approach to Board-level population health monitoring, Public Health Scotland and Scottish Government have worked with NHS Boards to develop an initial core indicator set."),
+  nav_panel("Purpose of the NHS board population health indicators",
+            h3("Purpose of the NHS board population health indicators"),
+            p("The indicators are designed to support NHS boards in embedding a population health approach within their strategic planning, decision-making and governance arrangements."),
 
-            p("The initial set covers overall population health and key stages of life, including maternity, childhood and adulthood. It brings together measures of health outcomes, determinants and risk factors, and selected measures of programme delivery. It is intended to help Boards understand population health and inequalities, track change over time, and identify areas that may need further investigation or action."),
+            p("They provide a consistent basis for understanding population health needs, outcomes and inequalities, monitoring change over time, and identifying areas that may require further investigation or action."),
 
-            p("The indicators are designed to support consistent discussion across Scotland and reduce duplication. Boards can also add indicators that reflect local priorities and carry out more detailed analysis where needed."),
+            p("The indicators are intended to support boards in strengthening their focus on prevention, informing priorities and service planning, and contributing to the ambitions of Scotland's Population Health Framework."),
 
-            p("This is one part of the wider approach to monitoring health and social care reform, particularly the Population Health Framework; it is not a complete assessment of reform delivery or a replacement for existing local intelligence and programme monitoring."),
+            p("The indicator set should be used alongside existing local intelligence, governance and performance monitoring arrangements, recognising that improving population health requires action across NHS boards, local authorities and wider partners."),
             br()
   ),
 
+  nav_panel("How to access the data",
+            h3("How to access the data"),
+            p("A complete list of the indicators, including details of their purpose and the decisions they can inform, is included in", 
+            tags$a("this Excel Workbook ",href = "https://www.scotpho.org.uk/media/2720/phf-board-indicators-01-december-2026.xlsx"),
+            " (on the Indicator list tab).",
+            "The majority of the indicators have data available in the public domain, and have been included in this profile.
+              For a small number of indicators, the data is available to Boards through other sources, which are detailed in the workbook."),
+            p("Data on the ScotPHO Online Profiles Tool is updated annually. Where more regular updates are available, users may wish to access these through the published sources."),
+            br()),
+  
+  
   nav_panel("Understanding the indicators",
             h3("Understanding the indicators"),
             p("The dashboard contains two types of indicators:"),
@@ -625,12 +637,6 @@ about_hbm_text <- navset_pill_list(
               "alongside local intelligence, service data, programme data, research and engagement with communities."),
             br()),
 
-  nav_panel("How the dashboard was developed",
-            h3("How the dashboard was developed"),
-            p("The indicator set was developed in collaboration with local Health Board colleagues. Boards shared their approach, reviewed the proposed indicators and definitions, and advised on how the indicators could be used in practice."),
-            p("Starting with a draft list produced by NHS Lanarkshire, proposals were discussed with Directors of Public Health and local population health intelligence leads. Written feedback was gathered, and topic experts also advised on the
-              most appropriate measures, definitions and data sources. Further work has clarified what each indicator describes and how it can inform decisions."),
-            br()),
 
 
   nav_panel("Feedback and contact",
