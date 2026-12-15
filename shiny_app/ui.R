@@ -347,14 +347,15 @@ page_navbar(
                                           ),
                                           ")"
                                         ),
-                                        tags$li(
-                                          "Number of referrals into adult weight management and type 2 diabetes prevention and remission (combined) (",
-                                          tags$a(
-                                            "Link to publication",
-                                            href = "https://publichealthscotland.scot/publications/outcomes-of-referrals-to-weight-management-and-type-2-diabetes-prevention-and-remission-services/",
-                                            target = "_blank"),
-                                          ")"
-                                        ),
+                                        # Comment out until robustness of indicator discussions resolved
+                                        # tags$li(
+                                        #   "Number of referrals into adult weight management and type 2 diabetes prevention and remission (combined) (",
+                                        #   tags$a(
+                                        #     "Link to publication",
+                                        #     href = "https://publichealthscotland.scot/publications/outcomes-of-referrals-to-weight-management-and-type-2-diabetes-prevention-and-remission-services/",
+                                        #     target = "_blank"),
+                                        #   ")"
+                                        # ),
                                         tags$li(
                                           "Number of people initiated on treatment for HCV (",
                                           tags$a(

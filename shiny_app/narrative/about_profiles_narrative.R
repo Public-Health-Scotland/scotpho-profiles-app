@@ -612,13 +612,22 @@ about_hbm_text <- navset_pill_list(
   
   nav_panel("Understanding the indicators",
             h3("Understanding the indicators"),
-            p("The dashboard contains two types of indicators:"),
-
-            tags$ol(
-              tags$li(tags$b("Health profiling")," indicators, that provide a broad picture of population health. They help users understand population needs, trends and inequalities, and the wider context in which NHS Boards operate. The outcomes they describe are shaped by many factors, largely beyond the direct control of NHS Boards"),
-              tags$li(tags$b("Programme monitoring")," indicators relate to outcomes that NHS Board activity may influence more directly, such as access to and uptake of services. They can help users consider whether services are reaching the intended populations and whether relevant outcomes are moving in the desired direction.",
-                      tags$b(" A change in a programme monitoring indicator does not, on its own, show that NHS Board activity caused the change."),
-                      "Other evidence is needed to understand why a trend has occurred and what may have contributed to it.")),
+            p("The indicators are classified by what they measure (see the Indicators list and Definitions tabs for details):"),
+            p("Health profiling indicators provide a broad picture of population health, including ",
+              tags$b("health outcomes")," and ",tags$b("risk factors/determinants"),
+              ".They help users understand population needs, trends and inequalities, and the wider context in which NHS Boards operate.
+              The outcomes they describe are shaped by many factors, largely beyond the direct control of NHS Boards."),
+            p(tags$b("Programme performance"), "  indicators relate to outcomes that NHS Board activity may influence more directly, 
+              such as access to and uptake of services. They can help users consider whether services are reaching the intended populations
+              and whether relevant outcomes are moving in the desired direction. A change in a programme monitoring indicator does not, on its 
+              own, show that NHS Board activity caused the change. Other evidence is needed to understand why a trend has occurred and what may 
+              have contributed to it."),
+            
+            # tags$ol(
+            #   tags$li(tags$b("Health profiling")," indicators, that provide a broad picture of population health. They help users understand population needs, trends and inequalities, and the wider context in which NHS Boards operate. The outcomes they describe are shaped by many factors, largely beyond the direct control of NHS Boards"),
+            #   tags$li(tags$b("Programme monitoring")," indicators relate to outcomes that NHS Board activity may influence more directly, such as access to and uptake of services. They can help users consider whether services are reaching the intended populations and whether relevant outcomes are moving in the desired direction.",
+            #           tags$b(" A change in a programme monitoring indicator does not, on its own, show that NHS Board activity caused the change."),
+            #           "Other evidence is needed to understand why a trend has occurred and what may have contributed to it.")),
 
             br()
   ),
