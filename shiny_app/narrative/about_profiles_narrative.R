@@ -579,9 +579,83 @@ about_shi_text <-
 
 
 #############################################.
-# Health board monitoring profile ------
+# NHS Board Population health indicators ----
+# (formerly Health board monitoring indicators) 
 #############################################.
 
-about_hbm_text <- "placeholder"
+
+about_hbm_text <- navset_pill_list(
+  widths = c(3, 9),
+
+  nav_panel("Purpose of the NHS board population health indicators",
+            h3("Purpose of the NHS board population health indicators"),
+            p("The indicators are designed to support NHS boards in embedding a population health approach within their strategic planning, decision-making and governance arrangements."),
+
+            p("They provide a consistent basis for understanding population health needs, outcomes and inequalities, monitoring change over time, and identifying areas that may require further investigation or action."),
+
+            p("The indicators are intended to support boards in strengthening their focus on prevention, informing priorities and service planning, and contributing to the ambitions of Scotland's Population Health Framework."),
+
+            p("The indicator set should be used alongside existing local intelligence, governance and performance monitoring arrangements, recognising that improving population health requires action across NHS boards, local authorities and wider partners."),
+            br()
+  ),
+
+  nav_panel("How to access the data",
+            h3("How to access the data"),
+            p("A complete list of the indicators, including details of their purpose and the decisions they can inform, is included in", 
+             tags$a("this Excel Workbook ",href = "https://www.scotpho.org.uk/media/2722/nhs-board-population-health-indicators-december-2026.xlsx"),
+            " (on the Indicator list tab).",
+            "The majority of the indicators have data available in the public domain, and have been included in this profile.
+              For a small number of indicators, the data is available to Boards through other sources, which are detailed in the workbook."),
+            p("Data on the ScotPHO Online Profiles Tool is updated annually. Where more regular updates are available, users may wish to access these through the published sources."),
+            br()),
+  
+  
+  nav_panel("Understanding the indicators",
+            h3("Understanding the indicators"),
+            p("The indicators are classified by what they measure (see the Indicators list and Definitions tabs for details):"),
+            p("Health profiling indicators provide a broad picture of population health, including ",
+              tags$b("health outcomes")," and ",tags$b("risk factors/determinants"),
+              ".They help users understand population needs, trends and inequalities, and the wider context in which NHS Boards operate.
+              The outcomes they describe are shaped by many factors, largely beyond the direct control of NHS Boards."),
+            p(tags$b("Programme performance"), "  indicators relate to outcomes that NHS Board activity may influence more directly, 
+              such as access to and uptake of services. They can help users consider whether services are reaching the intended populations
+              and whether relevant outcomes are moving in the desired direction. A change in a programme monitoring indicator does not, on its 
+              own, show that NHS Board activity caused the change. Other evidence is needed to understand why a trend has occurred and what may 
+              have contributed to it."),
+            
+            # tags$ol(
+            #   tags$li(tags$b("Health profiling")," indicators, that provide a broad picture of population health. They help users understand population needs, trends and inequalities, and the wider context in which NHS Boards operate. The outcomes they describe are shaped by many factors, largely beyond the direct control of NHS Boards"),
+            #   tags$li(tags$b("Programme monitoring")," indicators relate to outcomes that NHS Board activity may influence more directly, such as access to and uptake of services. They can help users consider whether services are reaching the intended populations and whether relevant outcomes are moving in the desired direction.",
+            #           tags$b(" A change in a programme monitoring indicator does not, on its own, show that NHS Board activity caused the change."),
+            #           "Other evidence is needed to understand why a trend has occurred and what may have contributed to it.")),
+
+            br()
+  ),
+  nav_panel("How to use the dashboard",
+            h3("How to use the dashboard"),
+            p("Use the dashboard to explore patterns in population health and consider what they may mean for local priorities, planning and prevention. You can use it to:"),
+            tags$ol(
+              tags$li("examine how relevant health determinants or outcomes are changing over time;"),
+              tags$li("compare patterns between areas and population groups;"),
+              tags$li("identify emerging needs and inequalities;"),
+              tags$li("identify outcomes that may require further attention; and"),
+              tags$li("inform discussions about priorities, services and preventive action.")),
+            br(),
+            p("When interpreting the findings, consider the wider social, economic and service context. ",
+              tags$b("Use the dashboard as a starting point for discussion and further investigation, "),
+              "alongside local intelligence, service data, programme data, research and engagement with communities."),
+            br()),
+
+
+
+  nav_panel("Feedback and contact",
+            h3("Feedback and contact"),
+            p("The indicators will remain under review to ensure they remain useful and relevant. We welcome feedback on all aspects of the profile including the indicator content and presentation, to help inform future updates. 
+              Please send any feedback to ",tags$a("phs.scotpho@phs.scot", href = "mailto:phs.scotpho@phs.scot", target = "_blank")),
+            br())
+) #close hbm navset
+
+
+
   
   

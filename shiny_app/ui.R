@@ -88,12 +88,22 @@ page_navbar(
                              )
                            })
                          ),
-
+      ## WHATS NEW TEXT----
             whats_new = layout_columns(
               width = 1,
               card(
                 card_header(bs_icon("info-circle-fill", size = "1.2em"), "What's new",class = "info-box-header"),
                 card_body(gap = 0,
+                          
+                          # New NHS board population health profile
+                          div(
+                            h4("December 2026 : New NHS board population health indicators", class = "profile-header"),
+                            p("A new set of indicators designed to support NHS boards in embedding a population health approach within their strategic planning, 
+                            decision-making and governance arrangements. The indicators will remain under review to ensure they remain useful and relevant. 
+                            We welcome feedback on all aspects of the profile, including the indicator content and presentation, to help inform future updates.")
+                          ),
+                          hr(),
+                          
 
                           # New mental health inequalities report
                           div(
@@ -145,22 +155,22 @@ page_navbar(
                           hr(),
                           
                           # New smoking attributable methodology
-                          div(
-                            h4("May 2026: Smoking attributable deaths and hospital admissions now available for 2023-2024", class = "profile-header"),
-                            p("The latest update includes a recalculation of historical data using a new and more accurate methodology. 
-                              Relative risks are now based on more recent research presented in the", tags$a("Royal College of Physicians' 2018 report.",
-                              href = "https://www.rcp.ac.uk/resources/hiding-in-plain-sight-treating-tobacco-dependency-in-the-nhs/", 
-                              target = "_blank")," This change brings Scotland's methodology in line with England and Wales."),
-                            p("The impact of the new methodology on 2023-2024 (and previously published) data, is a reduction of around 15-20% in admissions and deaths.
-                              This has been driven primarily by changes to included conditions."),
-                            p("These indicators are intended to complement the ", tags$a("Public Health Scotland publication",
-                              href = "https://publichealthscotland.scot/publications/smoking-attributable-hospital-admissions-and-deaths/smoking-attributable-hospital-admissions-and-deaths-scotland-2024/", 
-                              target = "_blank"), "released in May 2026. While ScotPHO have replicated the methodology used in this publication as closely as possible, 
-                              presentation of subnational breakdowns in the Profiles Tool necessitates calculation of two-year rolling averages rather than single year estimates."),
-                            p("For more information on the methodology changes (such as ICD-10 codes included), please see the PHS publication's ", 
-                              tags$a("Technical Document.", href = "https://publichealthscotland.scot/media/38690/2026-05-19-technical-documentv06_final.pdf", target = "_blank")),
-                          ),
-                          hr(),
+                          # div(
+                          #   h4("May 2026: Smoking attributable deaths and hospital admissions now available for 2023-2024", class = "profile-header"),
+                          #   p("The latest update includes a recalculation of historical data using a new and more accurate methodology. 
+                          #     Relative risks are now based on more recent research presented in the", tags$a("Royal College of Physicians' 2018 report.",
+                          #     href = "https://www.rcp.ac.uk/resources/hiding-in-plain-sight-treating-tobacco-dependency-in-the-nhs/", 
+                          #     target = "_blank")," This change brings Scotland's methodology in line with England and Wales."),
+                          #   p("The impact of the new methodology on 2023-2024 (and previously published) data, is a reduction of around 15-20% in admissions and deaths.
+                          #     This has been driven primarily by changes to included conditions."),
+                          #   p("These indicators are intended to complement the ", tags$a("Public Health Scotland publication",
+                          #     href = "https://publichealthscotland.scot/publications/smoking-attributable-hospital-admissions-and-deaths/smoking-attributable-hospital-admissions-and-deaths-scotland-2024/", 
+                          #     target = "_blank"), "released in May 2026. While ScotPHO have replicated the methodology used in this publication as closely as possible, 
+                          #     presentation of subnational breakdowns in the Profiles Tool necessitates calculation of two-year rolling averages rather than single year estimates."),
+                          #   p("For more information on the methodology changes (such as ICD-10 codes included), please see the PHS publication's ", 
+                          #     tags$a("Technical Document.", href = "https://publichealthscotland.scot/media/38690/2026-05-19-technical-documentv06_final.pdf", target = "_blank")),
+                          # ),
+                          # hr(),
 
 
                         # Climate profile info
@@ -323,6 +333,51 @@ page_navbar(
                                      )
                                  ),
                                  
+                                 # only display this card when Health Board Monitoring profile has been selected
+                                  card(
+                                    class = "m-3",
+                                    id = "HBM_banner",
+                                    card_header(bs_icon("info-circle-fill", size = "1.2em"), "Profile in development:", class = "info-box-header"),
+                                    card_body(
+                                      p("Background information about this profile can be viewed in the ",
+                                        actionLink(inputId = "hbm_about_link", label = "About this profile"), ## DOES THIS LINK NEED TO BE HBM EXPLICIT - its working in tool but not sure why
+                                        " section or guidance with a full list of the indicators identified can be ",
+                                        tags$a(
+                                            "downloaded in Excel format",
+                                            href = "https://www.scotpho.org.uk/media/2722/nhs-board-population-health-indicators-december-2026.xlsx")),  # also linked to in about profile narrative - excel file hosted in scotpho media library
+                                      
+                                      p("A small number of indicators included in the 'Adulthood' domain are not available within the ScotPHO profiles tool, these can be accessed using the details below."),
+                                      tags$ul(
+                                        tags$li(
+                                          "NHS Smoking services: Successful quit attempts (Percentage of annual LDP standard achieved) (", 
+                                          tags$a(
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/nhs-stop-smoking-services-scotland/",
+                                            target = "_blank"
+                                          ),
+                                          ")"
+                                        ),
+                                        # Comment out until robustness of indicator discussions resolved
+                                        # tags$li(
+                                        #   "Number of referrals into adult weight management and type 2 diabetes prevention and remission (combined) (",
+                                        #   tags$a(
+                                        #     "Link to publication",
+                                        #     href = "https://publichealthscotland.scot/publications/outcomes-of-referrals-to-weight-management-and-type-2-diabetes-prevention-and-remission-services/",
+                                        #     target = "_blank"),
+                                        #   ")"
+                                        # ),
+                                        tags$li(
+                                          "Number of people initiated on treatment for HCV (",
+                                          tags$a(
+                                            "Link to publication",
+                                            href = "https://publichealthscotland.scot/publications/surveillance-of-hepatitis-c-in-scotland/surveillance-of-hepatitis-c-in-scotland-progress-on-elimination-of-hepatitis-c-as-a-major-public-health-concern-2026-update/",
+                                            target = "_blank"),
+                                          ")"
+                                        ),
+                                        )
+                                    )
+                                 ),
+                                 
                                  # only display this card when physical activity profile selected
                                  conditionalPanel(condition = "input.profile_choices == 'Physical Activity'",
                                                   br(),
@@ -378,7 +433,7 @@ page_navbar(
                                  conditionalPanel("input.profile_choices == 'Children & Young People'", about_cyp_text),
                                  conditionalPanel("input.profile_choices == 'Climate'", about_cli_text),
                                  conditionalPanel("input.profile_choices == 'Physical Activity'", about_pa_text),
-                                 conditionalPanel("input.profile_choices == 'Health Board Monitoring", about_hbm_text)
+                                 conditionalPanel("input.profile_choices == 'NHS Board population health indicators'", about_hbm_text)
                        )
 
                        
