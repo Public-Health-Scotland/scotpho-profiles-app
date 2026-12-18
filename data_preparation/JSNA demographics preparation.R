@@ -36,3 +36,17 @@ jsna_housing_tenure <- jsna_housing_tenure |>
   left_join(geo_lookup, by = "code")
 ## save final file to local repo
 write_parquet(jsna_housing_tenure, "shiny_app/data/jsna_housing_tenure_dataset", compression = "zstd")
+
+
+
+## Populations by SIMD Decile----
+
+jsna_simd_populations <- read_parquet(file=paste0(scotpho_folder, "/Test Shiny Data/jsna_population_by_simd_centiles.parquet"))
+
+#match on geography names and parent areas 
+jsna_simd_populations  <- jsna_simd_populations|> 
+  left_join(geo_lookup, by = "code")
+
+
+## save final file to local repo
+write_parquet(jsna_simd_populations, "shiny_app/data/jsna_simd_pop_dataset", compression = "zstd")
