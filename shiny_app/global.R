@@ -48,7 +48,7 @@ popgroup_dataset <- setDT(read_parquet("data/popgroup_dataset.parquet")) # datas
 #JSNA datasets
 demographic_dataset <- setDT(read_parquet("data/demographic_dataset")) # dataset behind demographics population pyramid
 jsna_ethnicity_dataset <- setDT(read_parquet("data/jsna_ethnicity_dataset")) # dataset behind JSNA populations by ethnicity 
-jsna_housing_tenure_dataset <- setDT(read_parquet("data/demographic_dataset")) # dataset behind JSNA housing tenure
+jsna_housing_tenure_dataset <- setDT(read_parquet("data/jsna_housing_tenure_dataset")) # dataset behind JSNA housing tenure
 
 # lookups
 geo_lookup <- setDT(readRDS("data/profiles_geo_lookup.rds")) # geography lookup
